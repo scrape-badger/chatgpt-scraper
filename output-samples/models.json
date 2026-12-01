@@ -1,0 +1,50 @@
+{
+  "models": [
+    {
+      "slug": "gpt-5-6",
+      "title": "GPT-5.6 Luna",
+      "description": "Our latest and most advanced model",
+      "max_tokens": 34834,
+      "tags": [
+        "history_off_approved"
+      ]
+    },
+    {
+      "slug": "gpt-5-6-mini",
+      "title": "GPT-5.6 Luna",
+      "description": "Our latest and most advanced model",
+      "max_tokens": 34834,
+      "tags": [
+        "history_off_approved"
+      ]
+    },
+    {
+      "slug": "gpt-6",
+      "title": "GPT-6",
+      "description": "Our latest and most advanced model",
+      "max_tokens": 34834,
+      "tags": [
+        "history_off_approved"
+      ]
+    },
+    {
+      "slug": "gpt-6-mini",
+      "title": "GPT-6",
+      "description": "Our latest and most advanced model",
+      "max_tokens": 34834,
+      "tags": [
+        "history_off_approved"
+      ]
+    },
+    {
+      "slug": "auto",
+      "title": "Auto",
+      "description": "Use the right model for my request",
+      "max_tokens": 34834,
+      "tags": [
+        "history_off_approved"
+      ]
+    }
+  ],
+  "count": 5
+}
