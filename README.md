@@ -156,7 +156,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/ask.mjs) · [cURL](examples/curl/ask.sh) · [Output sample](output-samples/ask.json) (34 KB)
+[Node.js](examples/nodejs/ask.mjs) · [cURL](examples/curl/ask.sh) · [Output sample](output-samples/ask.json) (48 KB)
 
 ### Measure brand visibility in an answer
 
@@ -198,7 +198,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/brand-visibility.mjs) · [cURL](examples/curl/brand-visibility.sh) · [Output sample](output-samples/brand-visibility.json) (24 KB)
+[Node.js](examples/nodejs/brand-visibility.mjs) · [cURL](examples/curl/brand-visibility.sh) · [Output sample](output-samples/brand-visibility.json) (19 KB)
 
 ### List available models
 
@@ -236,28 +236,28 @@ A real response from `GET /v1/chatgpt/ask`, trimmed to the first items of each l
 ```json
 {
   "prompt": "What are the best noise cancelling headphones in 2026?",
-  "answer": "The best noise-cancelling headphones in 2026 depend on whether you prioritize **the strongest noise cancellation, sound quality, comfort, battery life, or value**.\n\nFor most people, I'd focus on premium over-ear wireless…",
+  "answer": "# Best noise-cancelling headphones in 2026\n\nIf you're looking for the best noise-cancelling headphones money can buy in 2026, three brands stand out: **Sony, Bose, and Sennheiser**.\n\nMy top recommendation is the **Sony W…",
   "citations": [
     {
-      "url": "https://www.rtings.com/headphones/reviews/best/by-feature/noise-cancelling",
-      "title": "The 6 Best Noise Cancelling Headphones - Black Friday 2026 - RTINGS.com",
+      "url": "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones",
+      "title": "Best noise-cancelling headphones 2026 – 5 awesome pairs recommended by our expert reviewers | What Hi-Fi?",
       "snippet": "",
-      "domain": "www.rtings.com",
-      "attribution": "www.rtings.com",
-      "pub_date_utc": 1794528000.0,
-      "published_at": "2026-11-13T00:00:00Z",
+      "domain": "www.whathifi.com",
+      "attribution": "www.whathifi.com",
+      "pub_date_utc": 1794268800.0,
+      "published_at": "2026-11-10T00:00:00Z",
       "start_index": null,
       "end_index": null,
       "matched_text": null
     },
     {
-      "url": "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones",
-      "title": "Best noise-cancelling headphones 2026 - 5 awesome pairs recommended by our expert reviewers",
-      "snippet": "What Hi-Fi?’s 2026 guide recommends five noise-cancelling headphones selected through expert listening and real-world testing for sound, ANC, comfort, build and battery life. The Sony WH-1000XM6 is the best overall choic…",
+      "url": "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones?M_BT=166182178566&lrh=eec94fa6bb23ad2ee8a8bf01c001257e0748c66b45a5a687eccb8058cf1cbf4a&m_i=%2B9R%2BC43eNWBiqcNRinoVdO7uGg%2Bs3At6q2PzueOqRhpv…",
+      "title": "Best noise-cancelling headphones 2026 – 5 awesome pairs recommended by our expert reviewers | What Hi-Fi?",
+      "snippet": "",
       "domain": "www.whathifi.com",
       "attribution": "www.whathifi.com",
-      "pub_date_utc": 1794333494.0,
-      "published_at": "2026-11-10T17:58:14Z",
+      "pub_date_utc": 1794268800.0,
+      "published_at": "2026-11-10T00:00:00Z",
       "start_index": null,
       "end_index": null,
       "matched_text": null
